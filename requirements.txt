@@ -1,0 +1,6 @@
+google-genai
+langgraph
+langchain-google-genai
+tavily-python
+rich
+python-dotenv
